@@ -1,0 +1,339 @@
+:root {
+  --bg: #f4f8ff;
+  --white: #ffffff;
+  --text: #1f2a44;
+  --muted: #506080;
+  --primary: #5b6cff;
+  --secondary: #ff7bbf;
+  --accent: #2ec5a7;
+  --border: #d9e2ff;
+  --shadow: 0 12px 30px rgba(36, 54, 126, 0.12);
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top right, #fce9ff 0, #f4f8ff 45%, #eef4ff 100%);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.2;
+  margin-top: 0;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+  background: rgba(244, 248, 255, 0.88);
+  border-bottom: 1px solid rgba(217, 226, 255, 0.7);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 74px;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.logo strong {
+  color: var(--primary);
+}
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 0;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  margin: 4px 0;
+  border-radius: 99px;
+  background: var(--text);
+}
+
+.hero {
+  padding: 4.8rem 0 3.5rem;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.hero-text,
+.hero-card,
+.pricing-box,
+.contact-box,
+.card,
+.reviews-grid blockquote,
+.photo-placeholder,
+.signup-form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.hero-text {
+  padding: 2rem;
+}
+
+.hero-text h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.9rem;
+}
+
+.hero-card {
+  padding: 2rem;
+  background: linear-gradient(170deg, #fff 0, #f1f6ff 100%);
+}
+
+.hero-card ul {
+  padding-left: 1.1rem;
+  margin: 0;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.section-alt {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.52), rgba(237, 245, 255, 0.5));
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  margin-bottom: 0.5rem;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.4rem;
+}
+
+.photo-placeholder {
+  min-height: 240px;
+  padding: 1.4rem;
+  display: grid;
+  place-content: center;
+  color: var(--muted);
+  border-style: dashed;
+}
+
+.cards,
+.reviews-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card,
+.reviews-grid blockquote {
+  padding: 1.3rem;
+  margin: 0;
+}
+
+.section-note {
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 1.2rem;
+}
+
+.pricing-box,
+.contact-box {
+  padding: 2rem;
+  text-align: center;
+}
+
+.price {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 800;
+  color: var(--primary);
+  margin: 0.4rem 0;
+}
+
+.price span {
+  font-size: 1rem;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.reviews-grid cite {
+  display: block;
+  margin-top: 0.9rem;
+  font-style: normal;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.signup-form {
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.signup-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 700;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 12px;
+  border: 1px solid #cfd9f7;
+  background: #fbfcff;
+  font: inherit;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 0;
+  padding: 0.8rem 1.3rem;
+  text-decoration: none;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), #7f79ff);
+  color: #fff;
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #1ba94c, #25d366);
+  color: #fff;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.social-link {
+  background: #fff;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.78rem 1.1rem;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.form-message {
+  grid-column: 1 / -1;
+  margin: 0.1rem 0 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.location {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.site-footer {
+  padding: 1.2rem 0 2rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 940px) {
+  .hero-content,
+  .split,
+  .cards,
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .site-nav {
+    position: absolute;
+    inset: 74px 0 auto;
+    background: #f6f9ff;
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 4%;
+    display: none;
+    flex-direction: column;
+  }
+
+  .site-nav.open {
+    display: flex;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .signup-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 3.5rem;
+  }
+}
